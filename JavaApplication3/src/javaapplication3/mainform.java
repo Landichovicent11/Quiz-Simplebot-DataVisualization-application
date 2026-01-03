@@ -608,6 +608,7 @@ public class mainform extends javax.swing.JFrame {
         jLabel23 = new javax.swing.JLabel();
         jLabel25 = new javax.swing.JLabel();
         jLabel31 = new javax.swing.JLabel();
+        Close1 = new javax.swing.JButton();
         userpane1 = new javax.swing.JPanel();
         jPanel5 = new javax.swing.JPanel();
         jLabel10 = new javax.swing.JLabel();
@@ -623,6 +624,7 @@ public class mainform extends javax.swing.JFrame {
         creditbtn3 = new javax.swing.JButton();
         jLabel27 = new javax.swing.JLabel();
         jLabel29 = new javax.swing.JLabel();
+        Close = new javax.swing.JButton();
         jPanel12 = new javax.swing.JPanel();
         Questionlbl = new javax.swing.JLabel();
         A1btn = new javax.swing.JRadioButton();
@@ -688,6 +690,7 @@ public class mainform extends javax.swing.JFrame {
         jLabel26 = new javax.swing.JLabel();
         jLabel28 = new javax.swing.JLabel();
         jLabel30 = new javax.swing.JLabel();
+        Close2 = new javax.swing.JButton();
         jPanel16 = new javax.swing.JPanel();
         backcreditsbtn = new javax.swing.JButton();
         jPanel17 = new javax.swing.JPanel();
@@ -856,7 +859,7 @@ public class mainform extends javax.swing.JFrame {
             .addGroup(loginLayout.createSequentialGroup()
                 .addGap(509, 509, 509)
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(403, Short.MAX_VALUE))
+                .addContainerGap(407, Short.MAX_VALUE))
         );
         loginLayout.setVerticalGroup(
             loginLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -987,6 +990,16 @@ public class mainform extends javax.swing.JFrame {
 
         jLabel31.setIcon(new javax.swing.ImageIcon(getClass().getResource("/javaapplication3/Spooky (3).png"))); // NOI18N
 
+        Close1.setBackground(new java.awt.Color(51, 153, 255));
+        Close1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        Close1.setForeground(new java.awt.Color(255, 255, 204));
+        Close1.setText("Close");
+        Close1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                Close1ActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout userpaneLayout = new javax.swing.GroupLayout(userpane);
         userpane.setLayout(userpaneLayout);
         userpaneLayout.setHorizontalGroup(
@@ -1004,15 +1017,17 @@ public class mainform extends javax.swing.JFrame {
                             .addComponent(quizstartbtn, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(jLabel23, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addGap(195, 195, 195)
-                        .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addComponent(chatlbl1)
-                            .addComponent(chatbtn1, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jLabel25, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                        .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(Close1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                .addComponent(chatlbl1)
+                                .addComponent(chatbtn1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                .addComponent(jLabel25, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))))
                 .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(userpaneLayout.createSequentialGroup()
                         .addGap(166, 166, 166)
                         .addComponent(creditlbl1)
-                        .addGap(0, 362, Short.MAX_VALUE))
+                        .addGap(0, 366, Short.MAX_VALUE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, userpaneLayout.createSequentialGroup()
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -1034,21 +1049,23 @@ public class mainform extends javax.swing.JFrame {
                     .addComponent(jLabel23, javax.swing.GroupLayout.PREFERRED_SIZE, 171, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel25, javax.swing.GroupLayout.PREFERRED_SIZE, 171, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel31, javax.swing.GroupLayout.PREFERRED_SIZE, 171, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 170, Short.MAX_VALUE)
-                .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 151, Short.MAX_VALUE)
+                .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(userpaneLayout.createSequentialGroup()
                         .addComponent(chatlbl1)
-                        .addGap(0, 0, Short.MAX_VALUE))
+                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                     .addGroup(userpaneLayout.createSequentialGroup()
                         .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(creditlbl1)
                             .addComponent(quizlbl1))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 126, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 145, Short.MAX_VALUE)
                         .addGroup(userpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(chatbtn1, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(quizstartbtn, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(creditbtn1, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(404, 404, 404))))
+                        .addGap(139, 139, 139)
+                        .addComponent(Close1, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(226, 226, 226))))
         );
 
         Credits.addTab("User", userpane);
@@ -1160,6 +1177,16 @@ public class mainform extends javax.swing.JFrame {
 
         jLabel29.setIcon(new javax.swing.ImageIcon(getClass().getResource("/javaapplication3/Spooky (3).png"))); // NOI18N
 
+        Close.setBackground(new java.awt.Color(51, 153, 255));
+        Close.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        Close.setForeground(new java.awt.Color(255, 255, 204));
+        Close.setText("Close");
+        Close.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                CloseActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout userpane1Layout = new javax.swing.GroupLayout(userpane1);
         userpane1.setLayout(userpane1Layout);
         userpane1Layout.setHorizontalGroup(
@@ -1179,7 +1206,7 @@ public class mainform extends javax.swing.JFrame {
                         .addComponent(chatlbl2)))
                 .addGroup(userpane1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(userpane1Layout.createSequentialGroup()
-                        .addGap(0, 142, Short.MAX_VALUE)
+                        .addGap(0, 146, Short.MAX_VALUE)
                         .addComponent(jPanel9, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(userpane1Layout.createSequentialGroup()
                         .addGap(256, 256, 256)
@@ -1193,6 +1220,10 @@ public class mainform extends javax.swing.JFrame {
                 .addGap(116, 116, 116)
                 .addComponent(creditbtn3, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(501, 501, 501))
+            .addGroup(userpane1Layout.createSequentialGroup()
+                .addGap(599, 599, 599)
+                .addComponent(Close, javax.swing.GroupLayout.PREFERRED_SIZE, 228, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         userpane1Layout.setVerticalGroup(
             userpane1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -1218,7 +1249,9 @@ public class mainform extends javax.swing.JFrame {
                 .addGroup(userpane1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(creditbtn2, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(creditbtn3, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addContainerGap(536, Short.MAX_VALUE))
+                .addGap(222, 222, 222)
+                .addComponent(Close, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(275, Short.MAX_VALUE))
         );
 
         Credits.addTab("Guest", userpane1);
@@ -1284,7 +1317,7 @@ public class mainform extends javax.swing.JFrame {
         jPanel12Layout.setHorizontalGroup(
             jPanel12Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel12Layout.createSequentialGroup()
-                .addGap(0, 653, Short.MAX_VALUE)
+                .addGap(0, 657, Short.MAX_VALUE)
                 .addComponent(quizconfirmbtn, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(637, 637, 637))
             .addGroup(jPanel12Layout.createSequentialGroup()
@@ -1529,7 +1562,7 @@ public class mainform extends javax.swing.JFrame {
         resultpaneLayout.setHorizontalGroup(
             resultpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(resultpaneLayout.createSequentialGroup()
-                .addContainerGap(226, Short.MAX_VALUE)
+                .addContainerGap(230, Short.MAX_VALUE)
                 .addGroup(resultpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, resultpaneLayout.createSequentialGroup()
                         .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -1742,7 +1775,7 @@ public class mainform extends javax.swing.JFrame {
                     .addGroup(jPanel3Layout.createSequentialGroup()
                         .addGap(16, 16, 16)
                         .addComponent(jLabel6)))
-                .addContainerGap(874, Short.MAX_VALUE))
+                .addContainerGap(878, Short.MAX_VALUE))
         );
         jPanel3Layout.setVerticalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -1889,6 +1922,16 @@ public class mainform extends javax.swing.JFrame {
 
         jLabel30.setIcon(new javax.swing.ImageIcon(getClass().getResource("/javaapplication3/Spooky (3).png"))); // NOI18N
 
+        Close2.setBackground(new java.awt.Color(51, 153, 255));
+        Close2.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        Close2.setForeground(new java.awt.Color(255, 255, 204));
+        Close2.setText("Close");
+        Close2.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                Close2ActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout AdminpaneLayout = new javax.swing.GroupLayout(Adminpane);
         Adminpane.setLayout(AdminpaneLayout);
         AdminpaneLayout.setHorizontalGroup(
@@ -1897,18 +1940,13 @@ public class mainform extends javax.swing.JFrame {
                 .addComponent(jPanel6, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(298, 298, 298)
                 .addComponent(jPanel15, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 265, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jPanel11, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
             .addGroup(AdminpaneLayout.createSequentialGroup()
-                .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addGroup(AdminpaneLayout.createSequentialGroup()
-                        .addGap(800, 800, 800)
-                        .addComponent(Databtn, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(AdminpaneLayout.createSequentialGroup()
-                        .addContainerGap()
-                        .addComponent(jLabel24, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(jLabel28, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap()
+                .addComponent(jLabel24, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(544, 544, 544)
+                .addComponent(jLabel28, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(AdminpaneLayout.createSequentialGroup()
                         .addGap(136, 136, 136)
@@ -1916,9 +1954,7 @@ public class mainform extends javax.swing.JFrame {
                         .addGap(0, 0, Short.MAX_VALUE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, AdminpaneLayout.createSequentialGroup()
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jLabel30, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(creditbtn4, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addComponent(jLabel30, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(30, 30, 30))))
             .addGroup(AdminpaneLayout.createSequentialGroup()
                 .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
@@ -1932,9 +1968,20 @@ public class mainform extends javax.swing.JFrame {
                             .addComponent(quizstartbtn2, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addGap(149, 149, 149)
                             .addComponent(chatbtn3, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addGap(284, 284, 284)
-                .addComponent(chatlbl3)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(AdminpaneLayout.createSequentialGroup()
+                        .addGap(284, 284, 284)
+                        .addComponent(chatlbl3)
+                        .addContainerGap())
+                    .addGroup(AdminpaneLayout.createSequentialGroup()
+                        .addGap(145, 145, 145)
+                        .addComponent(Databtn, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(creditbtn4, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, AdminpaneLayout.createSequentialGroup()
+                .addContainerGap(554, Short.MAX_VALUE)
+                .addComponent(Close2, javax.swing.GroupLayout.PREFERRED_SIZE, 228, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(662, 662, 662))
         );
         AdminpaneLayout.setVerticalGroup(
             AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -1955,19 +2002,15 @@ public class mainform extends javax.swing.JFrame {
                 .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(creditlbl3)
                     .addComponent(quizlbl3))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 125, Short.MAX_VALUE)
                 .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, AdminpaneLayout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 125, Short.MAX_VALUE)
-                        .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(chatbtn3, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(quizstartbtn2, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(404, 404, 404))
-                    .addGroup(AdminpaneLayout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(AdminpaneLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(creditbtn4, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(Databtn, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
+                    .addComponent(chatbtn3, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(quizstartbtn2, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(creditbtn4, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(Databtn, javax.swing.GroupLayout.PREFERRED_SIZE, 59, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(166, 166, 166)
+                .addComponent(Close2, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(199, 199, 199))
         );
 
         Credits.addTab("Admin", Adminpane);
@@ -2094,7 +2137,7 @@ public class mainform extends javax.swing.JFrame {
         jPanel16Layout.setHorizontalGroup(
             jPanel16Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel16Layout.createSequentialGroup()
-                .addGap(0, 539, Short.MAX_VALUE)
+                .addGap(0, 543, Short.MAX_VALUE)
                 .addGroup(jPanel16Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel16Layout.createSequentialGroup()
                         .addGroup(jPanel16Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
@@ -2123,7 +2166,7 @@ public class mainform extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(Credits)
+            .addComponent(Credits, javax.swing.GroupLayout.DEFAULT_SIZE, 1444, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -2460,6 +2503,30 @@ public class mainform extends javax.swing.JFrame {
       Credits.setSelectedIndex(loguser);//moves to quiz
     }//GEN-LAST:event_backcreditsbtnActionPerformed
 
+    private void CloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_CloseActionPerformed
+                JOptionPane.showMessageDialog(this,
+                 "Exiting Application...",
+                 "Closing",
+                  JOptionPane.ERROR_MESSAGE);
+         System.exit(0);
+    }//GEN-LAST:event_CloseActionPerformed
+
+    private void Close1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_Close1ActionPerformed
+                 JOptionPane.showMessageDialog(this,
+                 "Exiting Application...",
+                 "Closing",
+                  JOptionPane.ERROR_MESSAGE);
+         System.exit(0);
+    }//GEN-LAST:event_Close1ActionPerformed
+
+    private void Close2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_Close2ActionPerformed
+            JOptionPane.showMessageDialog(this,
+                 "Exiting Application...",
+                 "Closing",
+                  JOptionPane.ERROR_MESSAGE);
+         System.exit(0);
+    }//GEN-LAST:event_Close2ActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -2492,6 +2559,9 @@ public class mainform extends javax.swing.JFrame {
     private javax.swing.JRadioButton A4btn;
     private javax.swing.JPanel Adminpane;
     private javax.swing.JButton Backbtn;
+    private javax.swing.JButton Close;
+    private javax.swing.JButton Close1;
+    private javax.swing.JButton Close2;
     private javax.swing.JTabbedPane Credits;
     private javax.swing.JButton Databackbtn;
     private javax.swing.JButton Databtn;
